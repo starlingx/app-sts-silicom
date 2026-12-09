@@ -1,1 +1,0 @@
-stx-sts-silicom
